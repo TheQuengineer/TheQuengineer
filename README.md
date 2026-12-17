@@ -1,38 +1,45 @@
-### 👋 Hello, I'm Quentin
+# Quentin Thomas
+**Senior Data Scientist | Causal Inference, A/B Testing & Decision Systems**  
+Pittsburg, CA · [GitHub](https://github.com/TheQuengineer) · [Portfolio](https://thequengineer.github.io/TheQuengineer/)
 
-**Senior Data Scientist & Production Systems Architect** specializing in large-scale real-time streaming, distributed compute architectures, and enterprise data governance. 
-
----
-
-### 🔒 Note on My Contribution Graph
-If you are looking at my public contribution graph and wondering why it looks sparse, it’s because **the vast majority of my engineering and data science work over the last 10 years has been executed inside private enterprise repositories and secure corporate monorepos**. 
-
-Rather than working on open-source hobby projects, my focus has been on building, scaling, and maintaining high-availability production infrastructure serving millions of active users.
+I turn ambiguous product questions and messy behavioral data into defensible causal estimates, reliable experiments, and measurable retention gains. With 10+ years across data science and analytics—most recently leading and shipping ML/ranking systems as well as the NBA 75th ultimate draft algorithm at Warner Bros. Discovery / Bleacher Report. I treat pipelines and LLMs as means to an end, not the headline.
 
 ---
 
-### 🏗️ Enterprise Production Highlights (Last 10 Years)
+## Core Focus Areas
 
-* **Real-Time Stateful Streaming (*Alert Rank* & *Trending*):**
-  * Engineered and maintained production PySpark Structured Streaming and RocksDB state store pipelines on Databricks.
-  * Processed multi-terabyte behavioral telemetry for 10M+ active users, driving a 50% increase in video engagement while optimizing cluster compute costs.
-
-* **High-Visibility Statistical Modeling (*NBA 75th Anniversary Team*):**
-  * Developed the custom statistical ranking and algorithmic weighting models for the NBA 75th Anniversary Ultimate Draft Team, featured live on **NBA on TNT**.
-
-* **Enterprise GenAI & Agentic Systems (*Sports Intelligence Agent*):**
-  * Spearheaded the architecture and Proof of Concept for an internal intelligent data retrieval and reasoning agent, utilizing multi-step tool-calling workflows on Databricks Unity Catalog.
-
-* **Data Governance & Reliability Frameworks:**
-  * Enforced robust Medallion (Bronze/Silver/Gold) Delta Lake architectures, automated pipeline testing, and zero-downtime CI/CD deployments via Databricks Asset Bundles (DABs).
+* **Causal Inference & Quasi-Experimentation:** Difference-in-Differences (DiD), Synthetic Control, Instrumental Variables (IV), Propensity Score Matching (PSM), and Bayesian networks (`PyMC`) when randomization isn't feasible.
+* **A/B Testing & Experimentation:** Power/MDE sizing, CUPED variance reduction, sequential testing, switchback and cluster designs, interference/network checks, and guardrail metric architecture.
+* **Decision & Ranking Systems:** Translating statistical models into production ranking, personalization, and evaluation frameworks for AI/RAG workflows.
 
 ---
 
-### 🛠️ Core Tech Stack
-* **Languages & Frameworks:** Python 3.10, PySpark, SQL, PyMC
-* **Data & Compute Platforms:** Databricks, Delta Lake, Unity Catalog, Databricks Asset Bundles (DABs), Git CI/CD
-* **Methodologies:** Causal Inference, Bayesian Modeling, Distributed Systems Design, Automated Testing & Observability
+## Selected Case Studies & Projects
+
+### Alert Rank & Real-Time Content Experimentation (Bleacher Report / WBD)
+* **Problem:** Ranking real-time alerts and trending feeds without trading short-term clicks for notification fatigue or churn.
+* **Approach:** Framed ranking around controlled evaluation, statistical scoring, and retention guardrails across mobile surfaces.
+* **Supporting stack:** Python 3.10, PySpark Structured Streaming, Databricks, Delta Lake, RocksDB.
+
+### Sports Intelligence Agent & Evaluation (Databricks / Mosaic AI)
+* **Problem:** Grounding LLM responses in sports data while catching retrieval drift and hallucinations.
+* **Approach:** Built a RAG/agentic POC focused on evaluation criteria, attribution, and analytical utility before scaling.
+* **Supporting stack:** Mosaic AI, Vector Search, MLflow, Unity Catalog.
+
+### NBA 75th Anniversary Ultimate Draft Ranking (NBA on TNT)
+* **Problem:** Comparing players across eras with mismatched pace, rules, and roles.
+* **Approach:** Designed a transparent statistical ranking methodology unveiled live on broadcast ([Watch The Ultimate Draft on NBA.com](https://www.nba.com/watch/video/the-ultimate-draft-presented-by-hennessy))
+* **Supporting stack:** Python, SQL.
+
+### Quantitative Valuation Engine (`stock_valuator`)
+* **Problem:** Point-estimate DCF models hide tail risk and assumption sensitivity.
+* **Approach:** Built a CLI running 10,000-trial Monte Carlo DCF simulations to inspect distributions and downside bounds across equities and ETFs.
+* **Supporting stack:** Python 3.10, NumPy/SciPy, probabilistic modeling.
 
 ---
 
-*Looking to connect or discuss architectural strategy? Reach out via [LinkedIn](https://www.linkedin.com/in/quentin-thomas-6651bb42).*
+## Technical Toolkit
+
+* **Methods:** Causal inference, A/B testing, CUPED, causal reinforcement learning, Bayesian modeling (`PyMC`), Monte Carlo simulation.
+* **Languages & Warehouses:** SQL (PostgreSQL, MySQL), Python 3.10, R, Snowflake.
+* **Execution & MLOps:** PySpark, Databricks, Delta Lake, Airflow, MLflow, Docker, AWS.
